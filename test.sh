@@ -5,7 +5,7 @@ if [ $? -ne 0 ] ; then
     exit
 fi
 
-for test in LesMiserables.txt ../readme.md huffman.go huffman.exe; do
+for test in LesMiserables.txt readme.md huffman.go huffman.exe; do
     echo === Testing $test ===
     echo Compressing
     ./huffman.exe -c $test compressed.cchf
